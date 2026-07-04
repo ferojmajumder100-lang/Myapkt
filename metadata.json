@@ -1,0 +1,6 @@
+{
+  "name": "Social Shortcuts",
+  "description": "Quick settings, password, two-factor authentication, and contact info shortcuts for Facebook and Instagram in a beautifully designed WebView container.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
